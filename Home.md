@@ -25,3 +25,4 @@ Inmediatamente siguiendo D.3 hago una búsqueda usando
 una entrada que debería recuperar al menos una entrada. Ahora haga una
 búsqueda usando una entrada que no debería recuperar ninguna entrada.
 ## Sección E - Historial de Commits
+![Captura de pantalla 2024-06-02 212730](https://github.com/imnanadotcom/Solano_LibretaDirecciones/assets/126527776/9e73e0be-84d0-40ae-b0fc-d2380eeef443)
