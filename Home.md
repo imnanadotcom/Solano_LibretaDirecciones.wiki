@@ -6,14 +6,14 @@ Este sistema de consola es un programa de libreta de direcciones que permite rea
 ### A.1) Estado del sistema
 Los registros se pueden agregar, eliminar, buscar por apellido, mostrarse en orden alfabético y agregar entradas desde un txt. Todas las funcionalidades principales están implementadas y funcionan según las pruebas proporcionadas. 
 ### A.2) Lista de clases
-* AddressBook: Gestiona la lista de entradas. Permite agregar, eliminar, buscar y mostrar las entradas. Para almacenar las direcciones hace uso de una lista.
-*** AddressEntry:** Representa una entrada de dirección individual con atributos como nombre, apellido, calle, ciudad, estado, código postal, número de teléfono y dirección de correo electrónico.
-*** AddressBookApplication:** El método main inicializa el sistema. 
-*** Menu:** Proporciona la interfaz para interactuar con el sistema. Se hace uso del bucle while para manejar las entradas del usuario y las distintas opciones implementan los métodos de AddressBook. 
-*** AddressBookTest:** Contiene pruebas unitarias con JUnit para la clase AddressBook.
-*** AddressEntryTest:** Contiene pruebas unitarias con JUnit para la clase AddressEntry.
-*** AddressBookApplication: **Contiene pruebas unitarias con JUnit para la clase AddressBook.
-*** MenuTest:** Contiene pruebas unitarias con JUnit para la clase Menu.
+* ** AddressBook:** Gestiona la lista de entradas. Permite agregar, eliminar, buscar y mostrar las entradas. Para almacenar las direcciones hace uso de una lista.
+* ** AddressEntry:** Representa una entrada de dirección individual con atributos como nombre, apellido, calle, ciudad, estado, código postal, número de teléfono y dirección de correo electrónico.
+* ** AddressBookApplication:** El método main inicializa el sistema. 
+* ** Menu:** Proporciona la interfaz para interactuar con el sistema. Se hace uso del bucle while para manejar las entradas del usuario y las distintas opciones implementan los métodos de AddressBook. 
+* ** AddressBookTest:** Contiene pruebas unitarias con JUnit para la clase AddressBook.
+* ** AddressEntryTest:** Contiene pruebas unitarias con JUnit para la clase AddressEntry.
+* ** AddressBookApplication: **Contiene pruebas unitarias con JUnit para la clase AddressBook.
+* ** MenuTest:** Contiene pruebas unitarias con JUnit para la clase Menu.
 ## Sección B - URL de JavaDoc
 ## Sección C - UML/Diseños
 ### C.1) Diagrama UML
