@@ -1,3 +1,5 @@
+
+***
 # Proyecto - Aplicación de consola "Libreta de Direcciones"
 ## Sección A - Descripción
 ### A.1) Estado del sistema
