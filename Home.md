@@ -25,17 +25,27 @@ Leer entradas del archivo de datos seguidas de Mostrar
 listado. El archivo de datos debe contener un mínimo de 2 direcciones. Incluir
 captura de pantalla de salida y también mostrar el contenido correspondiente
 del archivo de datos.
+![image](https://github.com/imnanadotcom/Solano_LibretaDirecciones/assets/126527776/ade4939e-415a-4bd3-b313-b45b534a7f13)
+![image](https://github.com/imnanadotcom/Solano_LibretaDirecciones/assets/126527776/9e8a7b8f-03c4-4ceb-ac75-6225c2dd2108)
 ### D.2) Evidencia 2:
 inmediatamente después de D.1, agregue un nuevo objeto
 AddressEntry seguido de un mostrar el resultado de un nuevo listado en
-consola
+consola. 
+![image](https://github.com/imnanadotcom/Solano_LibretaDirecciones/assets/126527776/e6b4aa0f-8b4a-4941-8bc1-96d87c74fa1e)
+![image](https://github.com/imnanadotcom/Solano_LibretaDirecciones/assets/126527776/7c8590f8-3cc4-462a-a501-9325bfa6c5ce)
 ### D.3) Evidencia 3: 
 Inmediatamente después de D.2 hacer una eliminación de
 una entrada seguida de un mostrar listado
+![image](https://github.com/imnanadotcom/Solano_LibretaDirecciones/assets/126527776/cfe156c6-173d-4014-88bf-39cec3f0b072)
+![image](https://github.com/imnanadotcom/Solano_LibretaDirecciones/assets/126527776/f17850ba-d0ff-4572-b088-fc724321f37f)
 ### D.4) Evidencia 4: 
 Inmediatamente siguiendo D.3 hago una búsqueda usando
 una entrada que debería recuperar al menos una entrada. Ahora haga una
 búsqueda usando una entrada que no debería recuperar ninguna entrada.
+![image](https://github.com/imnanadotcom/Solano_LibretaDirecciones/assets/126527776/c31e61ef-eca3-49a8-9fc2-9a17ee6da2b1)
+![image](https://github.com/imnanadotcom/Solano_LibretaDirecciones/assets/126527776/51fb17eb-2a21-471b-bc21-044b3f9c9023)
+## Extra
+![image](https://github.com/imnanadotcom/Solano_LibretaDirecciones/assets/126527776/f3c31c3e-844a-4b14-b050-b0bbbf7548ea)
 ## Sección E - Historial de Commits
 ![Captura de pantalla 2024-06-02 212730](https://github.com/imnanadotcom/Solano_LibretaDirecciones/assets/126527776/9e73e0be-84d0-40ae-b0fc-d2380eeef443)
 ![Captura de pantalla 2024-06-02 212740](https://github.com/imnanadotcom/Solano_LibretaDirecciones/assets/126527776/f14a31cd-0f1a-4614-a4e9-e50c72f7fe80)
