@@ -25,7 +25,7 @@ Leer entradas del archivo de datos seguidas de Mostrar
 listado. El archivo de datos debe contener un mínimo de 2 direcciones. Incluir
 captura de pantalla de salida y también mostrar el contenido correspondiente
 del archivo de datos.
-![image](https://github.com/imnanadotcom/Solano_LibretaDirecciones/assets/126527776/ade4939e-415a-4bd3-b313-b45b534a7f13)
+![image](https://github.com/imnanadotcom/Solano_LibretaDirecciones/assets/126527776/3c354149-fb7e-407e-a2ad-fd5ea65a3f72)
 ![image](https://github.com/imnanadotcom/Solano_LibretaDirecciones/assets/126527776/9e8a7b8f-03c4-4ceb-ac75-6225c2dd2108)
 ### D.2) Evidencia 2:
 inmediatamente después de D.1, agregue un nuevo objeto
