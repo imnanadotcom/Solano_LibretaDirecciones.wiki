@@ -28,7 +28,7 @@ del archivo de datos.
 ![image](https://github.com/imnanadotcom/Solano_LibretaDirecciones/assets/126527776/3c354149-fb7e-407e-a2ad-fd5ea65a3f72)
 ![image](https://github.com/imnanadotcom/Solano_LibretaDirecciones/assets/126527776/9e8a7b8f-03c4-4ceb-ac75-6225c2dd2108)
 ### D.2) Evidencia 2:
-inmediatamente después de D.1, agregue un nuevo objeto AddressEntry seguido de un mostrar el resultado de un nuevo listado en consola. 
+inmediatamente después de D.1, agregue un nuevo objeto AddressEntry seguido de un mostrar el resultado de un nuevo listado en consola.  
 ![image](https://github.com/imnanadotcom/Solano_LibretaDirecciones/assets/126527776/e6b4aa0f-8b4a-4941-8bc1-96d87c74fa1e)
 ![image](https://github.com/imnanadotcom/Solano_LibretaDirecciones/assets/126527776/7c8590f8-3cc4-462a-a501-9325bfa6c5ce)
 ### D.3) Evidencia 3: 
